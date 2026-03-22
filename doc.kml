@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.opengis.net/kml/2.2 http://schemas.opengis.net/kml/2.2.0/ogckml22.xsd http://www.google.com/kml/ext/2.2 http://code.google.com/apis/kml/schema/kml22gx.xsd">
+<Document id="Letter_FeatureOutlineMasks">
+  <name>Letter_FeatureOutlineMasks</name>
+  <snippet></snippet>
+  <description><![CDATA[Letter_FeatureOutlineMasks]]></description>
+  <Folder id="FeatureLayer0">
+    <name>Letter_FeatureOutlineMasks</name>
+    <snippet></snippet>
+    <description><![CDATA[Letter_FeatureOutlineMasks]]></description>
+    <Placemark id="ID_00000">
+      <name>1</name>
+      <snippet></snippet>
+      <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+</head>
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+<td>1</td>
+</tr>
+<tr>
+<td>
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+<tr>
+<td>SHAPE</td>
+<td>Polygon</td>
+</tr>
+<tr bgcolor="#D4E4F3">
+<td>FID_Letter</td>
+<td>1</td>
+</tr>
+<tr>
+<td>SHAPE_Length</td>
+<td>6955.686581</td>
+</tr>
+<tr bgcolor="#D4E4F3">
+<td>SHAPE_Area</td>
+<td>564157.571543</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body><script type="text/javascript">
+				function changeImage(attElement, nameElement) {
+				document.getElementById('imageAttachment').src = attElement;
+				document.getElementById('imageName').innerHTML = nameElement;}
+			</script></html>
+]]></description>
+      <styleUrl>#PolyStyle00</styleUrl>
+      <MultiGeometry>
+        <Polygon>
+          <extrude>0</extrude><altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs><LinearRing><coordinates> -52.75776505038478,47.52615504796337,0 -52.75780298084935,47.52670300144808,0 -52.75791684051497,47.52721156712144,0 -52.75810663117832,47.52768075037493,0 -52.75837235104272,47.52811054923243,0 -52.75876597303729,47.52855824242014,0 -52.75924340066134,47.5289513609804,0 -52.76008688457716,47.52942549755181,0 -52.76080097246449,47.529681331795,0 -52.76165154139294,47.52987597448676,0 -52.76274431318998,47.5299990179774,0 -52.76418500519152,47.53004004292353,0 -52.76679151909068,47.53004005748065,0 -52.76679156400643,47.52228571793174,0 -52.76415441126789,47.52228570155258,0 -52.76288676892605,47.52231693719763,0 -52.76186707777232,47.52241066707323,0 -52.76097808879749,47.52259683783617,0 -52.76010254670413,47.52290539471134,0 -52.75979815975663,47.52305412517291,0 -52.75901975878315,47.52357811436585,0 -52.75839946758789,47.52423858698241,0 -52.75812193128424,47.52467864448486,0 -52.75792368477912,47.5251447409518,0 -52.75780472268269,47.52563687629554,0 -52.75776505038478,47.52615504796337,0</coordinates></LinearRing></outerBoundaryIs>
+          <innerBoundaryIs><LinearRing><coordinates> -52.76410826032015,47.52317106018027,0 -52.76526922682369,47.5231710704929,0 -52.76526914238205,47.52915477414776,0 -52.76410813635265,47.52915476565596,0 -52.76316241517436,47.52912741604248,0 -52.76238585035732,47.52904538652633,0 -52.76171806433469,47.52890171234282,0 -52.7610864579601,47.52868604444329,0 -52.76042627707465,47.52833151117552,0 -52.76007214322334,47.52803810312749,0 -52.75978709880053,47.52769917805833,0 -52.75945843847575,47.52700069335967,0 -52.75934891407967,47.52617071013051,0 -52.75944890465563,47.52533941928377,0 -52.75974879373852,47.52465785057606,0 -52.76001394946092,47.52432603863294,0 -52.76034518166237,47.52403503221287,0 -52.76094056347312,47.52368660406728,0 -52.76148656129945,47.52347245190352,0 -52.76233220656182,47.52328040666978,0 -52.76315680339877,47.52319839106111,0 -52.76410826032015,47.52317106018027,0</coordinates></LinearRing></innerBoundaryIs>
+        </Polygon>
+      </MultiGeometry>
+    </Placemark>
+  </Folder>
+  <Style id="PolyStyle00">
+    <LabelStyle>
+      <color>00000000</color>
+      <scale>0.000000</scale>
+    </LabelStyle>
+    <PolyStyle>
+      <color>ccf5bfc2</color>
+      <outline>0</outline>
+    </PolyStyle>
+  </Style>
+</Document>
+</kml>
